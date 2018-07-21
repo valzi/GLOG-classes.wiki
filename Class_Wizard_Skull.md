@@ -6,7 +6,7 @@ Not a Necromancer per se, just a wizard with a special taste for skulls. They ha
 
 ## Templates
 
-*See Class Wizard General*.
+See *[[Class Wizard General|Class_Wizard_General]]* .
 
 ## Description
 
@@ -92,12 +92,12 @@ By focusing all your will on a single skull, you can call out to it and entice i
 ### 12. Skull Friends
 **R**: 60' **T**: Skull or Group of Skulls **D**: [dice] Hours
 You target either a mass of smaller skulls or a single massive skull depending on invested MD and animate them into Skull Friends.  
-  
+
 1-6: 1 human skull, HD 2, 1d6 Damage  
 7-12: 4 human skulls, 1 Giant Skull HD 4, 2d6 Damage  
 13-18: 16 human skulls, 1 Dragon Skull HD 6, 3d6 Damage  
 19+: 64 human skulls, 1 Blue Whale Skull HD 8, 4d6 Damage  
-  
+
 Feel free to mix and match within reason and resources. While these skulls are under your control, they grow little limbs and totter after you at your Movement. When animated en masse, they function as a single creature and may do things like stacking themselves up or pull off those bullshit fire ant rafts. Bigger skulls could be potentially ridden in.
 
 ## Mishaps
