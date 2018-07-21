@@ -1,4 +1,4 @@
-
+Note: this is a guide to help you, not a form you must follow.
 
 # [Class Name]
 
