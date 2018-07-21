@@ -6,7 +6,7 @@ Describe how the class might fit into a setting, perhaps yours. Feel free to del
 
 ## Templates
 
-*See Class Wizard General*.
+See *[[Class Wizard General|Class_Wizard_General]]* .
 
 ## Description
 
