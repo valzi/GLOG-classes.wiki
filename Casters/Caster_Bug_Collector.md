@@ -143,3 +143,9 @@ Tundra Badge: Your max HP is increased by 3.
 8. Remorhaz Larva: Releases pungent pheromone when pinched.  20% chance to summon an angry remorhaz in 1d6 hours.
 9. Remorhaz Pupa: Melts all ice or snow in a 10' radius.  Does 2d6 damage (save for half) to all ice- or cold-based creatures in the same area (including creatures that are weak against fire).
 10. White Widow Spider: As the *mend *spell.  Loves to repair domestic tools.
+
+
+
+# Credit
+
+http://goblinpunch.blogspot.com/2015/05/new-class-bug-collector.html
