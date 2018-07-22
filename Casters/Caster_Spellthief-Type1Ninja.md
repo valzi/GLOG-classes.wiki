@@ -1,5 +1,4 @@
-Adapted from this Hack and Slash class: [<span
-class="underline">http://hackslashmaster.blogspot.com/2013/02/on-blue-mage.html</span>](http://hackslashmaster.blogspot.com/2013/02/on-blue-mage.html)
+Adapted from this Hack and Slash class: [http://hackslashmaster.blogspot.com/2013/02/on-blue-mage.html](http://hackslashmaster.blogspot.com/2013/02/on-blue-mage.html)
 
 Spellthief
 ----------

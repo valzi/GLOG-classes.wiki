@@ -1,9 +1,7 @@
 Inspired by the character Elan from the webcomic The Order of the Stick:
-[<span
-class="underline">http://www.giantitp.com/comics/oots0001.html</span>](http://www.giantitp.com/comics/oots0001.html)
+[http://www.giantitp.com/comics/oots0001.html](http://www.giantitp.com/comics/oots0001.html)
 
-Also inspired by this Goblin Punch post about Bard NPCs: [<span
-class="underline">http://goblinpunch.blogspot.com/2016/01/bardic-services.html</span>](http://goblinpunch.blogspot.com/2016/01/bardic-services.html)
+Also inspired by this Goblin Punch post about Bard NPCs: [http://goblinpunch.blogspot.com/2016/01/bardic-services.html](http://goblinpunch.blogspot.com/2016/01/bardic-services.html)
 
 Bard
 ----
