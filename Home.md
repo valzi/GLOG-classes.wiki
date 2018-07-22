@@ -2,4 +2,4 @@ We're trying to include every GLOG class in our list. Please submit yours. You c
 
 I would greatly appreciate your submissions in any format, but you'll help me out even more if they're written in Markdown.
 
-You may find the templates (Template_Class and Template_Class_Wizard) listed on the right helpful.
+You may find the templates *[[Template_Class|Template_Class]]*  and *[[Template_Class_Wizard|Template_Class_Wizard]])* helpful.
