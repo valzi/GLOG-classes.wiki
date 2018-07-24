@@ -88,7 +88,11 @@ Surviving any situation against the odds requires a sacrifice, even if no bargai
 
 # Notes
 
-This [excellent alternative](http://goblinpunch.blogspot.com/2016/12/designing-races.html) is especially great if you'd like to encourage an entire player party to be made up of orcs.
+This [excellent alternative](http://goblinpunch.blogspot.com/2016/12/designing-races.html) is great if you want to keep normal classes and apply some of the above ideas, especially if you'd like to encourage an entire player party to be made up of orcs.
+
+This class is all about forcing players to fight, CONSTANTLY. It creates a totally different, totally inferior playstyle.
+
+It's good for a change. I cannot imagine an orc-campaign being at all fun, however. When your players are tired of being killed in battles in the endless, horrible dungeon, ask them if they want to be orcs, just once.
 
 # Credit
 
