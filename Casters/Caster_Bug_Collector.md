@@ -1,27 +1,6 @@
-
-# IN PROGRESS. DO NOT USE.
-
 # Bug Collector
 
-Level 1
-
-Bug Collecting 1
-Bug Badges
-Save +4 vs Bugs
-
-Level 2
-
-Bug Collecting 2
-Bug Buddy
-
-Level 3
-
-Bug Collecting 4
-Speak with Insects OR Killing Jar
-
-Level 4+
-
-If you want to expand this class beyond level 3, I wouldn't just increasing the number of bug collected each day (although you could certainly do that).  Instead, I'd give them an expanded table of bugs in each ecosystem with d12 different bugs each.  Bugs number 11-12 have more powerful effects.  Then at level 6, increase it to a d14 table, with two more powerful bugs.  Et cetera.
+## Description
 
 Bugs are insects, spiders, snails, slugs, and limbless worms of all types.
 
@@ -29,9 +8,32 @@ A Save vs Bugs is a save against any effect that originated from a bug, or any e
 
 Each bug collector begins play with a Butterfly Staff (functions as both a quarterstaff and a butterfly net), a bug journal, and a comfy pair of shorts.
 
+## Templates
 
+**A**
+
+Bug Collecting - 1
+Bug Badges
+Save +4 vs Bugs
+
+**B** 
+
+Bug Collecting - 2
+Bug Buddy
+
+**C** 
+
+Bug Collecting - 4
+Speak with Insects OR Killing Jar
+
+**D** 
+
+Expanded Ecosystems
+
+**A:**
 
 **Bug Collecting**
+
 This is how many bugs you can collect--if you have a positive Intelligence modifier, add it.  Right before dawn, you can spend an hour gathering this many bugs.  At any other time, you can spend 8 hours gathering this many bugs.  You cannot collect more than 2x this number of bugs in a given day.
 
 Each ecosystem has a different selection of bugs.  Bugs are collected randomly.  Each time you get a new bug, enter it in your bug journal.  (DMs: Make up a fun fact about each bug.)  Once you've collected all 10 bugs in each ecosystem at least once, you get a bug badge.
@@ -46,17 +48,33 @@ These are random items that you find near bugs.  It might be a half-eaten leaf o
 
 You also get mad respect from other bug collectors.  The number of bug badges is directly proportionate to the chance that you will have more bug badges than other bug collectors.  If you have more bug badges than other bug collectors, you outrank them, and can boss the around.
 
+**B:**
+
 **Bug Buddy**
 
 You gain a bug buddy of a type chosen by you (butterfly, beetle, non-poisonous centipede, spider, ant, worm, moth, or fly).  This must be a mundane bug without any special powers, no bigger than what you could fit in your (closed) mouth.  The bug has Int 3 and obeys you unhesitatingly.  It can understand commands of up to two words, optionally pointing to something as well.  If your bug buddy dies, you get half the normal XP from this session, and you gain a new bug buddy the next time you go bug collecting.
 
+**C:**
+
 **Speak With Insects**
+
 This effect is permanent.  Bugs mostly know things related to food and predators.  Poisonous insects are sarcastic.  Shelled insects are gruff.  Worms and caterpillars are naive.  Grasshoppers and crickets are jokesters, and are intelligent to provide pleasant conversation partners.  Ants are boring.  You can also talk to purple worms, who have personalities like furious trucks.
 
+**OR**
+
 **Killing Jar**
+
 You can store a bug in a killing jar indefinitely, but only *one* bug.  This lets you "lock" one of your collected bugs (spells), so that it lasts beyond the 1-day expiration date.
 
-**Ecosystem: Cave**
+**D:**
+
+**Expanded Ecosystems**
+
+Expanded table of bugs in each ecosystem with d12 different bugs each.  Bugs number 11-12 have more powerful effects.  Then at level 6, increase it to a d14 table, with two more powerful bugs.  Et cetera.
+
+## Ecosystems
+
+### Cave
 
 1. Albino Cricket: Gain darkvision for 10 minutes.
 2. Crocodile Maggot: Summon a giant centipede (HD 1) not under your control.
@@ -69,7 +87,7 @@ You can store a bug in a killing jar indefinitely, but only *one* bug.  This let
 9. Rot Grub: as the classic monster.  Becomes "armed" once it leaves your hand.
 10. Vociferous Cricket: Gain noisy echolocation (60 ft) for 2 hours.
 
-**Ecosystem: Forest**
+### Forest
 
 Forest Badge: Take half dacaster from poison.  No effect on poisons that don't deal HP or ability score dacaster.
 
@@ -84,7 +102,7 @@ Forest Badge: Take half dacaster from poison.  No effect on poisons that don't d
 9. Unicorn Fly: Heals 1d6 HP and grants a new save against an ongoing disease.
 10. Whistling Grub: Incredibly annoying sound.  Supernaturally delicious if eaten.  Can be used to summon a random encounter.  Only applies to random encounters that are interested in eating an incredibly delicious grub-thing.
 
-**Ecosystem: Plains**
+### Plains
 
 Plains Badge: Save +1 when wearing shorts.  You cannot wear shorts with armor heavier than leather.
 
@@ -99,7 +117,7 @@ Plains Badge: Save +1 when wearing shorts.  You cannot wear shorts with armor he
 9. Purple Worm Larva: 1-in-6 chance of summoning a purple worm (HD 10) not under your control.
 10. Zattis Dragonfly.  Kicks up dust in a 100' radius.
 
-Ecosystem: Desert
+### Desert
 
 Desert Badge: +2 to save against blindness and or light effects.
 
@@ -114,7 +132,7 @@ Desert Badge: +2 to save against blindness and or light effects.
 9. Sacred Scarab: If a ranged attack roll is successful (20' max), bites the target for 1d4 damage immediately, and again on the next two subsequent rounds.  Also incredibly valuable to most mummies, who will bargain in order to possess it.
 10. Sacred Sand Lion: Throwable up to 20'  All creatures within 10' must save or be sucked into the sand, dust, or loose dirt that they are standing on.  Only sucks people down 3', so humans will be stuck up to their waist, while dogs will suffocate unless swiftly rescued.
 
-Ecosystem: City
+### City
 
 City Badge: You get +1 to hit with quarterstaffs and butterfly nets.
 
@@ -129,7 +147,7 @@ City Badge: You get +1 to hit with quarterstaffs and butterfly nets.
 9. Termite Queen: Destroys a shack (or wooden object shack-sized or smaller) in 1 day by devouring all of the wooden components.  Destroys a cottage in 1 week (50% chance of being noticed and stopped halfway through).  Destroys a mansion in 1 month (80% chance of being noticed and stopped halfway through).  Multiple bugs do not increase chance of success.
 10. Unlucky Moth: Circles your head.  The next time you would be hit by a small projectile (arrow, slingstone) the moth intercepts it and dies, sparing you the attack.
 
-Ecosystem: Tundra
+### Tundra
 
 Tundra Badge: Your max HP is increased by 3.
 
@@ -142,10 +160,10 @@ Tundra Badge: Your max HP is increased by 3.
 7. Proxy Moth: Turns an equal amount of ice into ~1000 silver coins.  Lasts for 3 days before turning back into ice (or water, if the temperature is warm enough).
 8. Remorhaz Larva: Releases pungent pheromone when pinched.  20% chance to summon an angry remorhaz in 1d6 hours.
 9. Remorhaz Pupa: Melts all ice or snow in a 10' radius.  Does 2d6 damage (save for half) to all ice- or cold-based creatures in the same area (including creatures that are weak against fire).
-10. White Widow Spider: As the *mend *spell.  Loves to repair domestic tools.
+10. White Widow Spider: As the *mend* spell.  Loves to repair domestic tools.
 
 
 
 # Credit
 
-http://goblinpunch.blogspot.com/2015/05/new-class-bug-collector.html
+[Arnold K](http://goblinpunch.blogspot.com/2015/05/new-class-bug-collector.html). (Modified for brevity/clarity and compiled by [Michael R. Bacon](https://buildingsarepeople.blogspot.com/))
