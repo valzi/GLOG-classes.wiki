@@ -20,7 +20,13 @@ C: MURDER MURDER, BLOOD JEALOUSY
 
 D: MURDER MURDER MURDER, CLEAVE, WARCHIEF PRAYER
 
+<<<<<<< HEAD
 You gain +2 ATK for each Orc template you possess. An adventurer's first template must be an Orc template or none will ever be an Orc template.
+=======
+You gain +3 ATK for each Orc template you possess. A roll of 20 always misses.
+
+**An adventurer's first template must be an Orc template or none will ever be an Orc template.**
+>>>>>>> eba9dee0f91a18df88f23356ab08586d32f0c74e
 
 **A:**
 

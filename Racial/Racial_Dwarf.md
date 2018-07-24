@@ -25,7 +25,9 @@ C: Heart of the Mountain
 
 D: Liver of the Delver
 
-You gain +1 HP for each Dwarf template you possess. An adventurer's first template must be a Dwarf template or none will ever be a dwarf template.
+You gain +1 HP for each Dwarf template you possess. 
+
+**An adventurer's first template must be a Dwarf template or none will ever be a dwarf template.**
 
 **A:**
 
