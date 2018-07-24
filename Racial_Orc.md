@@ -18,7 +18,7 @@ B: MURDER, DISEASE IMMUNITY, SACRIFICE
 
 C: MURDER MURDER, BLOOD JEALOUSY
 
-D: MURDER MURDER MURDER, WARCHIEF PRAYER
+D: MURDER MURDER MURDER, CLEAVE, WARCHIEF PRAYER
 
 You gain +3 ATK for each Orc template you possess. An adventurer's first template must be an Orc template or none will ever be an Orc template.
 
@@ -60,7 +60,11 @@ Save against Intelligence whenever someone else kills someone you attempted to k
 
 **MURDER MURDER MURDER**
 
-Gain an *additional* +1 to all damage rolls.
+Gain an *additional* +1 to all damage rolls. 
+
+**CLEAVE**
+
+Whenever you reduce a creature to 0 HP with an attack, you can make another attack with the same weapon against a target within 5’. You can only cleave an number of targets equal to your Level in a single round.
 
 **WARCHIEF PRAYER**
 
