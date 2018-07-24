@@ -13,17 +13,21 @@ Each bug collector begins play with a Butterfly Staff (functions as both a quart
 **A**
 
 Bug Collecting - 1
+
 Bug Badges
+
 Save +4 vs Bugs
 
 **B** 
 
 Bug Collecting - 2
+
 Bug Buddy
 
 **C** 
 
 Bug Collecting - 4
+
 Speak with Insects OR Killing Jar
 
 **D** 
