@@ -34,31 +34,31 @@ Expanded Ecosystems
 
 **Bug Collecting**
 
-This is how many bugs you can collect--if you have a positive Intelligence modifier, add it.  Right before dawn, you can spend an hour gathering this many bugs.  At any other time, you can spend 8 hours gathering this many bugs.  You cannot collect more than 2x this number of bugs in a given day.
+This is how many bugs you can collect. Add Intelligence modifier, if it's positive. Right before dawn, you can spend an hour gathering this many bugs.  At any other time, you can spend 8 hours gathering this many bugs.  You cannot collect more than 2x this number of bugs in a given day.
 
-Each ecosystem has a different selection of bugs.  Bugs are collected randomly.  Each time you get a new bug, enter it in your bug journal.  (DMs: Make up a fun fact about each bug.)  Once you've collected all 10 bugs in each ecosystem at least once, you get a bug badge.
+Each ecosystem has a different selection of bugs.  Bugs are collected randomly.  Each time you get a new bug, enter it in your bug journal. 
 
-After being collected, each bug only stays alive (and therefore useful) for the rest of the day.  (They're functionally equivalent to spells, in case you were wondering, so this is equivalent to getting a random selection of spells each day.)
+After being collected, each bug only stays alive (and therefore useful) for the rest of the day. 
 
-Each bug can be used for its effect once, and then the bug either escapes, dies, or is eaten.  This really depends on whatever sort of fiction the DM wants to enforce.  (But I recommend that nursery spiders should be eaten to gain the effects of *spider climb*.)
+Each bug can be used for its effect once, and then the bug either escapes, dies, or is eaten. 
 
 **Bug Badges**
 
-These are random items that you find near bugs.  It might be a half-eaten leaf or a chrysalis.  To others, it's just a piece of trash.  To you, it is a magic talisman that bestows magical powers.  And, you're right!  But only while you wear it.  However, you can only carry so many bug badges at a time.  If you carry too many, you lose the effects of one of your older ones.
+Once you've collected all 10 bugs in each ecosystem at least once, you get a bug badge. These are random items that you find near bugs.  It might be a half-eaten leaf or a chrysalis.  To others, it's just a piece of trash.  To you, it is a magic talisman that bestows magical powers but only while you wear it.  However, you can only carry a few bug badges at a time. (Ask the GM.)  If you carry too many, you lose the effects of one of your older ones.
 
-You also get mad respect from other bug collectors.  The number of bug badges is directly proportionate to the chance that you will have more bug badges than other bug collectors.  If you have more bug badges than other bug collectors, you outrank them, and can boss the around.
+You also get mad respect from other bug collectors. The number of bug badges is directly proportionate to the chance that you will have more bug badges than other bug collectors.  If you have more bug badges than other bug collectors, you outrank them, and can boss them around.
 
 **B:**
 
 **Bug Buddy**
 
-You gain a bug buddy of a type chosen by you (butterfly, beetle, non-poisonous centipede, spider, ant, worm, moth, or fly).  This must be a mundane bug without any special powers, no bigger than what you could fit in your (closed) mouth.  The bug has Int 3 and obeys you unhesitatingly.  It can understand commands of up to two words, optionally pointing to something as well.  If your bug buddy dies, you get half the normal XP from this session, and you gain a new bug buddy the next time you go bug collecting.
+You gain a bug buddy of a type chosen by you (butterfly, beetle, non-poisonous centipede, spider, ant, worm, moth, or fly.) This must be a mundane bug without any special powers, no bigger than what you could fit in your (closed) mouth. The bug has Int 3 and obeys you unhesitatingly.  It can understand commands of up to two words, optionally pointing to something as well.  If your bug buddy dies, you get half the normal XP from this session, and you gain a new bug buddy the next time you go bug collecting.
 
 **C:**
 
 **Speak With Insects**
 
-This effect is permanent.  Bugs mostly know things related to food and predators.  Poisonous insects are sarcastic.  Shelled insects are gruff.  Worms and caterpillars are naive.  Grasshoppers and crickets are jokesters, and are intelligent to provide pleasant conversation partners.  Ants are boring.  You can also talk to purple worms, who have personalities like furious trucks.
+This effect is permanent.  Bugs mostly know things related to food and predators.  Poisonous insects are sarcastic.  Shelled insects are gruff.  Worms and caterpillars are naive.  Grasshoppers and crickets are jokesters, and are intelligent conversationalists.  Ants are boring.  You can also talk to purple worms, who have personalities like furious trucks.
 
 **OR**
 
@@ -70,7 +70,7 @@ You can store a bug in a killing jar indefinitely, but only *one* bug.  This let
 
 **Expanded Ecosystems**
 
-Expanded table of bugs in each ecosystem with d12 different bugs each.  Bugs number 11-12 have more powerful effects.  Then at level 6, increase it to a d14 table, with two more powerful bugs.  Et cetera.
+Expand the table of bugs in each ecosystem with d12 different bugs each.  Bugs number 11-12 have more powerful effects.  Then at level 6, increase it to a d14 table, with two more powerful bugs.  Et cetera.
 
 ## Ecosystems
 
