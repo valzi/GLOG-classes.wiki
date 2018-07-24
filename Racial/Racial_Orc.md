@@ -12,7 +12,7 @@ Starting Skill: Warrior. See *Professions* for a second skill. Keep rolling unti
 
 ## Templates
 
-A: WAR, NIGHT RAIDER
+A: WAR, NIGHT RAIDER, CRUEL EYES WATCH, RAMPAGE
 
 B: MURDER, DISEASE IMMUNITY, SACRIFICE
 
@@ -20,9 +20,13 @@ C: MURDER MURDER, BLOOD JEALOUSY
 
 D: MURDER MURDER MURDER, CLEAVE, WARCHIEF PRAYER
 
-You gain +3 ATK for each Orc template you possess. An adventurer's first template must be an Orc template or none will ever be an Orc template.
+You gain +2 ATK for each Orc template you possess. An adventurer's first template must be an Orc template or none will ever be an Orc template.
 
 **A:**
+
+**RAMPAGE**
+
+Add +1 to your damage rolls for each enemy you finished off during this combat.
 
 **WAR**
 
@@ -31,6 +35,12 @@ Intelligence maximum = 5 in non-war things. Wisdom maximum = 5 in non-war things
 **NIGHT RAIDER**
 
 Bright light causes -3 to all your rolls.
+
+**FAVOR** Every 1 or 20 rolled in combat adds one point of FAVOR with the gods. Roll under FAVOR with a d6 each morning or suffer -Level to all rolls.
+
+**HATED**
+
+Civilization hates you. It will kill you on sight. Orcs kill you on sight if you are not of their tribe. Safe places to rest, sell, or trade. People in or near adventure locations may not always be so judgmental. Everyone you travel with is equally hated.
 
 **B:**
 
@@ -44,7 +54,7 @@ You are immune to most diseases. Diseases caused by contact with the undead are 
 
 **SACRIFICE**
 
-You have lived too long to evade sacrifice. If you don't dedicate at least one humanoid kill per week by ritual (*any* ritual) to the cruel gods, you will waste away. Lose one CON per day until this is rectified. CON lost in this way cannot be recovered by rest or by magic.
+You have lived too long to evade sacrifice. If you don't dedicate at least one humanoid kill per day by ritual (*any* ritual) to the cruel gods, you will waste away. Lose one CON per day until this is rectified. CON lost in this way cannot be recovered by rest or by magic.
 
 **C:**
 
@@ -78,7 +88,7 @@ Surviving any situation against the odds requires a sacrifice, even if no bargai
 
 # Notes
 
-This [excellent alternative](http://goblinpunch.blogspot.com/2016/12/designing-races.html) is especially great if you'd like to encourage an entire player party to made up of orcs.
+This [excellent alternative](http://goblinpunch.blogspot.com/2016/12/designing-races.html) is especially great if you'd like to encourage an entire player party to be made up of orcs.
 
 # Credit
 
