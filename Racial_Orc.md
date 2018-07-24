@@ -75,3 +75,11 @@ Bargains always include promises of violence, gifts of violence, or both. The go
 Surviving any situation against the odds requires a sacrifice, even if no bargain was made. The bargain was implicit.
 
 "If my clan survives this battle," the warchief says, "I will sacrifice ten of their number atop the Red Tree.  Grant me this covenant, O Lord of Teeth, O Cracker of Bones, and I will fulfill my vow." - [Arnold K](http://goblinpunch.blogspot.com/2014/11/god-hates-orcs.html).  The orc gods do not speak or communicate in any way other than direct action. Orcs may only assume their request has been granted when the desired outcome occurs.
+
+# Notes
+
+This [excellent alternative](http://goblinpunch.blogspot.com/2016/12/designing-races.html) is especially great if you'd like to encourage an entire player party to made up of orcs.
+
+# Credit
+
+Michael R. Bacon. [Buildings Are People](https://buildingsarepeople.blogspot.com).
