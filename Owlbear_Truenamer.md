@@ -3,11 +3,11 @@ Starting equipment: shield, interesting book, additional language
 Skill (1d3): Archivist, Runes, Angels
 
 > **A** 	Words of Power, Shatter Effect
-
+>
 > **B** 	+3 tiles, Reorder Reality
-
+>
 > **C** 	+3 tiles, Lord over Lesser Tongues
-
+>
 > **D** 	+4 tiles, Favoured Word OR Modify Details
 
 
