@@ -1,4 +1,5 @@
-Starting equipment: leather armour, axe, bow and 20 arrows, shield, camp follower
+Starting equipment: leather armour, axe, bow, quiver, shield
+
 Skill (1d3): Farmer, Soldier, Sailor
 
 > **A**	Parry, +1 Attack, d8 HD
@@ -84,96 +85,96 @@ Decapitate: -2 to hit. After this attack hits and deals damage, if the target ha
 7. Greatsword (1d10+STR, 2-h)
 
 > Passive: If you deal 8+ damage, target is disarmed or knocked prone (their choice).
-
-Power Attack: -2 to hit and +2 to damage.
+>  
+> Power Attack: -2 to hit and +2 to damage.
 
 
 8. Halberd (1d10+STR, 2-h)
 
-Enemies you hit are pushed 5ft in a direction of your choice.
-
-Slow Strike: +2 to hit, but you automatically lose initiative.
+> Passive: Enemies you hit are pushed 5ft in a direction of your choice.
+> 
+> Slow Strike: +2 to hit, but you automatically lose initiative.
 
 
 9. Lance (1d10+STR, 2-h)
 
-Only requires one hand if mounted.
-
-Peasant Slayer: Does double damage against unmounted targets.
+> Passive: Only requires one hand if mounted.
+> 
+> Peasant Slayer: Does double damage against unmounted targets.
 
 
 10. Maul (1d10+STR, 2-h)
 
-Deal x2 damage to prone targets.
-
-Skullcrusher: x2 damage on a hit. Spend your next turn recovering.
+> Passive: Deal x2 damage to prone targets.
+>  
+> Skullcrusher: x2 damage on a hit. Spend your next turn recovering.
 
 
 11. Quarterstaff (1d6+STR)
 
-+1 Defense.
-
-Sweeping Blow: Make two attacks at 1d4+STR against two targets.
+> Passive: +1 Defense.
+> 
+> Sweeping Blow: Make two attacks at 1d4+STR against two targets.
 
 
 12. Rapier (1d8+DEX, light, 2-h*)
 
-Gambit when rolling Defence, if moderately armoured or less
-
-Riposte: +/- up to 2 Def against single target, -/+ damage for next round
+> Passive: Gambit when rolling Defence, if moderately armoured or less
+>  
+> Riposte: +/- up to 2 Def against single target, -/+ damage for next round
 
 
 13. Sabre (1d6+STR)
 
-+1 to hit humanoid opponents.
-
-Brave Attack: get +2 to hit and +2 to damage, but if you miss, you lose your next turn.
+> Passive: +1 to hit humanoid opponents.
+>  
+> Brave Attack: get +2 to hit and +2 to damage, but if you miss, you lose your next turn.
 
 
 14. Scythe (1d8+STR, 2-h)
 
-Increase damage to 1d10+STR
-
-Cut Down: Make two attacks against adjacent enemies at -4 
+> Passive: Increase damage to 1d10+STR
+>  
+> Cut Down: Make two attacks against adjacent enemies at -4 
 
 
 15. Spear (1d6+STR optional, thrown)
 
-+1 Def to adjacent allies.
-
-Brace: Set spear to grant free attack against charging enemies.
+> Passive: +1 Def to adjacent allies.
+>  
+> Brace: Set spear to grant free attack against charging enemies.
 
 
 16. Stiletto (1d4+1, light)
 
-You can always have at least one stiletto hidden that will not not be found if you get searched.
-
-Backstab: Double damage. Only works against unaware opponents that you actually stab in the back.
+> Passive: You can always have at least one stiletto hidden that will not not be found if you get searched.
+>  
+> Backstab: Double damage. Only works against unaware opponents that you actually stab in the back.
 
 
 17. Sword (1d6+STR)
 
-If held in two hands, can be used in close quarters and grapples, as if it were a Light weapon.
-
-Versatile Attack: Unscrew the pommel and throw it, hold the blade and attack with the hilt or do something bizarre, +3 to hit the first time you use it in combat.
+> Passive: If held in two hands, can be used in close quarters and grapples, as if it were a Light weapon.
+>  
+> Versatile Attack: Unscrew the pommel and throw it, hold the blade and attack with the hilt or do something bizarre, +3 to hit the first time you use it in combat.
 
 
 18. Warhammer (1d6+STR)
 
-Ignore half the armour of any target.
-
-Ground Pound: Hit the ground. Adjacent enemies must save or fall over.
+> Passive: Ignore half the armour of any target.
+>  
+> Ground Pound: Hit the ground. Adjacent enemies must save or fall over.
 
 
 19. War Pick (1d6+STR)
 
-Embeds in armour on a crit. Target's armour is reduced by 1, is grappled until you are disarmed.
-
-Crushing Strike: -2 to hit. Target's armour is reduced by 1.
+> Passive: Embeds in armour on a crit. Target's armour is reduced by 1, is grappled until you are disarmed.
+>  
+> Crushing Strike: -2 to hit. Target's armour is reduced by 1.
 
 
 20. Whip (1d4, light, reach)
 
-Grab an object or limb instead of dealing damage.
-
-Choke: -2 to hit, target automatically takes 1d6 non-lethal damage each round while attached.
+> Passive: Grab an object or limb instead of dealing damage.
+>  
+> Choke: -2 to hit, target automatically takes 1d6 non-lethal damage each round while attached.
