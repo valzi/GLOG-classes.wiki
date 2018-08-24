@@ -1,4 +1,5 @@
 Starting equipment: shield, interesting book, additional language
+
 Skill (1d3): Archivist, Runes, Angels
 
 **A** 	Words of Power, Shatter Effect
