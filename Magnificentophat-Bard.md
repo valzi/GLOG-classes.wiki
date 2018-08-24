@@ -1,5 +1,3 @@
-So...this is an all new class. I tried to play to the slightly magical social role idea, without going the full casting route of WotC. I give experience for monsters in my game, if you don't, you could just let Tales give you experience at all. Charming and Leader are only +1 because +1 is pretty powerful on a 2d6, especially when you probably already have a bonus. Rouse, I took from the Tactician, but upgraded it since it was a 
-
 So...this is an all new class. I just tried to combine the social and minor magic role that bards play. I give experience for monsters in my campaign, so if you don't Tales could just give you experience for them. While Charming and Leader are only +1, that's on a 2d6. Rouse is from the Tactician, but upgraded because it's a capstone ability. I modified Mentor because my players really like taking care of a few select retainers.
 
 **Bard**  
