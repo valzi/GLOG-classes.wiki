@@ -24,5 +24,5 @@ Until you cast a spell 8 times and use up a skill slot, MD spent on it only retu
 **Very Lucky:** You get an additional use of your Lucky ability per day and can give it to an ally if you could have plausibly assisted them.   
 **Leader:** Your retainers will have a morale that is one point higher than normal.  
 **Mentor:** At the end of every session, pick a PC at a lower level. They gain XP equal to 2% of your total XP. You can also pick an NPC, but they only gain 1% of your XP.  
-**Loyal Henchmen:** If you would take physical damage, you can opt for an adjacent hireling to take it instead.
-Rouse: Once per day, you can shout encouragement to your allies. Everyone who can hear you gains 1d6+1 hp. If you use this ability outside of combat, everyone gains 2d6+2 hp.
+**Loyal Henchmen:** If you would take physical damage, you can opt for an adjacent hireling to take it instead.  
+**Rouse:** Once per day, you can shout encouragement to your allies. Everyone who can hear you gains 1d6+1 hp. If you use this ability outside of combat, everyone gains 2d6+2 hp.
