@@ -10,6 +10,7 @@ F: Riposte
 You gain +1 HP for each Fighter template you possess   
  
 **Parry:** You can block with melee weapons. The enemy’s attack automatically hits and you subtract damage rolled by your parrying weapon. Dual wielding lets you roll both dice and take the highest. If the damage is 6 or more, you test breakage for your weapon. This makes you immune to critical hits. Once per day, you can block maximum damage. 
+
  **Notches:** Each time you attain a total of 10, 20, 30, and 50 kills with a weapon type, you can unlock a special ability for that weapon, increase your critical range by one step, or +1 damage.  
 **Tricky:** You get +2 to Combat Maneuver rolls. Additionally, whenever you attack and get exactly the number you needed, you may make an opposed Dex vs Strength or Dex (whichever is higher). If you succeed, you successfully execute a free Combat Maneuver.  
 **Impress:** Whenever you win a fight against challenging foes, people who didn’t like you make a new reaction roll with a +4 bonus. This even works on people you just defeated, unless you caused them undeserved or disproportionate harm. Hirelings get a +2 to Morale or a new Save vs Fear.  
