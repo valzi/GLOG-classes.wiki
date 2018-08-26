@@ -1,4 +1,4 @@
-**Tiers (sigh, Templates)** have all the stats included, except Save which is just +level. I should probably include that anyway.
+**Tiers (sigh, Templates)** have all the stats included, except Save (which is just +1/level) and standard HD (which is 1d6 unless listed)
 
 **Gambits** are easy, for your next attack claim something good on a _hit_ (a grapple, a disarm, a shove, a new tactical position) while betting something bad on a _miss_ (quite similar). If you are in danger, then the Miss Condition will be worse, and vice versa.
 
