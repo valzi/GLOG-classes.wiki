@@ -1,4 +1,4 @@
-Starting equipment: Clothes, destiny, your fists, a rival
+Starting equipment: clothes, destiny, your fists (1d4, +1 Att), your body (1d8, -1 Def), a rival
 
 Skill (1d3): Begging, Cooking, Meditation
 
@@ -12,7 +12,7 @@ Skill (1d3): Begging, Cooking, Meditation
 
 **Martial Arts**
 
-Monk weapons include quarterstaves, throwing knives, anything stolen in combat, your fists (1d4, +1 Attack), your body (1d8, -1 Def). You can apply either your Dexterity or Strength modifier to Attack and damage with any monk weapons.
+Monk weapons include quarterstaves, throwing knives, anything stolen in combat, your fists (1d4, +1 Attack), your body (1d8, -1 Defence until next round). You can apply either your Dexterity or Strength modifier to Attack and damage with any monk weapons.
 
 **Dodge**
 
