@@ -107,6 +107,7 @@ Adaptation: Detachable limbs, spare life.
 1. Wall of X
 
 Decay: Situational, float away, melt or become a small hill.
+
 Adaptation: Situational, usually utility.
 
 **Nature**
