@@ -18,7 +18,7 @@ Monk weapons include quarterstaves, throwing knives, anything stolen in combat, 
 
 While unarmoured and not using a shield, you get +1 Defense per level, up to a maximum of +6.
 
-**Secret Techniques **
+[**Secret Techniques**](http://goblinpunch.blogspot.com/2016/01/detaching-advancement-from-levels.html)
 
 You learn your first Secret Technique, Stunning Fist: -2 attack, enemy must save or be stunned. Every time you are soundly defeated by a powerful foe but survive, you've got an opportunity to learn a new Secret Technique based on the enemy that defeated you. You’ll need to spend a day training in a suitably dramatic location, and can only use the Secret Technique-in-training while directly in pursuit of their eventual defeat. After that, you’ve unlocked it permanently. Alternatively, you can seek out a Hidden Master to learn Secret Techniques..
 
