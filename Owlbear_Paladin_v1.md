@@ -1,4 +1,4 @@
-Starting equipment: sword, chainmail, holy symbol (+1 VM while held), random spell, additional random item based on skill
+Starting equipment: sword, chainmail, holy symbol (+1 Valour while held), random spell, additional random item based on skill
 
 Skill (1d3): Wandering Judge (+silver dust), Priest (+pagan idol), Chosen One (+salt)
 
