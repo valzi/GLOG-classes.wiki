@@ -128,6 +128,7 @@ Adaptation: Special fruit, extra “limbs"
 1. Rend Portal
 
 Decay: N/A. Mishaps and Dooms are altered.
+
 Adaptation: N/A. Learn a new Name when you would gain a Beneficial Mutation.
 
 **Exemplar (Either from a Divine, Fiendish or Spirit)**
