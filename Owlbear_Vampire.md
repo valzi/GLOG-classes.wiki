@@ -1,4 +1,4 @@
-Every year you have been a vampire grants one maximum Blood Charge. Draining a full-sized humanoid grants 1 charge, can be expended for a reroll on any 1d20. If you start as a vampire, you have been afflicted for 1d6-1 years.
+Every year you have been a vampire grants one maximum Blood Charge. Draining a full-sized humanoid grants 1 charge, can be expended for a reroll on any 1d20. If you start as a vampire, you have been afflicted for 1d6-1 years. Ancient vampires will have accrued dozens, if not hundreds of Charges. [Shame they are all dead](http://goblinpunch.blogspot.com/2014/11/where-vampirescome-from.html). You know, properly this time.
 
 Starting equipment: Too much eyeliner, stiletto, two copper flasks of blood
 
