@@ -30,7 +30,7 @@ They finally grow. Count as a dagger, allow for feeding during combat, still a 1
 
 **Thralls**
 
-Feeding someone 1d6 HP of your blood _charms_ them for an hour, gives them your half your Allergies (at -2), and is highly addictive. Draining someone fully and then giving them 1d6 of your HP has an [age]-in-10 chance of giving them vampirism. 
+Feeding someone 1d6 HP of your blood _charms_ them for an hour, gives them your half your Allergies (the same list, but at -2), and is highly addictive. Draining someone fully and then giving them 1d6 of your HP has an [age]-in-10 chance of giving them vampirism. 
 
 **Lascivious**
 
@@ -46,7 +46,7 @@ It's huge. If you pick one you've already located in-game, it's yours. Otherwise
 
 **Transform**
 
-Transform at will into a creature with your face that can either fly, swim, burrow, move at x2 your speed or squeeze through small gaps, you can do this for 1 hour per level.
+Pick a creature that can either fly, swim, burrow, move at x2 your speed or squeeze through small gaps. Each day you can transform into that creature for 1 hour per level. It always has your face.
 
 **Blood Magic**
 
