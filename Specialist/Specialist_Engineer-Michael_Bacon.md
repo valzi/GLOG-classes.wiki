@@ -201,3 +201,4 @@ An evil, selfish character might keep having great ideas about how to prevent wo
 |   11 | Confusion   |
 |   12 | Obsession   |
 
+**Credit**: Michael Bacon
