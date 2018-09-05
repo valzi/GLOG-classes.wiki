@@ -33,6 +33,7 @@ If you are protecting at least one person who truly deserves it, you can ignore 
 As an action, touch a someone with a Minor Injury and beseech the Authority for aid. Your target makes a Goodness check, if they succeed, the injury fades as if it were never there. If the target is possessed or diseased and succeeds the Goodness check, the infestation takes 2d6 damage.
 
 **Divine Arsenal**
+
 Choose one of the following for your Smites:
 * Ignore all damage resistances
 * Deal +1d12 damage
