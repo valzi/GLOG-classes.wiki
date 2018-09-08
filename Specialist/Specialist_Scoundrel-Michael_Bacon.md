@@ -5,13 +5,13 @@ Starting Equipment: leather armor, lockpicks, dagger
 
 Starting Skill: Derived from the signature item (see below.) For example, the skill for whip is "whip." Also gain the Locksmith and Pickpocket skills when you take your first Scoundrel template.
 
-A: Signature Item
+**A: Signature Tool**
 
-B: Always Prepared
+**B: Always Prepared**
 
-C: Intuition
+**C: Intuition**
 
-D: Opportunist
+**D: Opportunist**
 
 You gain +1 Stealth for each Scoundrel template you possess.
 
