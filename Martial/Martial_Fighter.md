@@ -15,11 +15,11 @@ D: **Impress, Cleave**
 
 You gain +1 HP for each Fighter template you possess.
 
-**Parry**
+## **Parry**
 
 Once per day you can reduce incoming damage by 1d12 points. If you also choose to sunder your shield, you can reduce the damage by 12 points instead of 1d12. 
 
-**Notches**
+## **Notches**
 
 Each time you attain a total of 10, 20, 30, and 50 kills with a weapon type (such as 10 kills with a dagger), you unlock a new ability for that weapon, chosen from the list below. Keep track of your kills and special abilities on the back of your character sheet. 
 
@@ -29,15 +29,15 @@ Each time you attain a total of 10, 20, 30, and 50 kills with a weapon type (suc
 
 For example, a Fighter with 50 flail kills (4 notches) could have +1 damage, a critical range of (1-3), and the ability to stun an opponent for one round on a critical hit. The GM decides what counts as a kill.
 
-**Tricky**
+## **Tricky**
 
 You get +2 to Combat Maneuver rolls. Additionally, whenever you attack and get exactly the number you needed, you may make an opposed Dex vs Strength or Dex (whichever is higher.) If you win, you successfully execute a free Combat Maneuver. 
 
-**Impress**
+## **Impress**
 
 Whenever you win a fight against challenging foes, people who don't like you make a new reaction roll with a +4 bonus. This even works on people you just defeated in combat, unless you caused them undeserved or disproportionate harm. Hirelings get a +2  to Morale, or a new Save vs Fear.
 
-**Cleave**
+## **Cleave**
 
 Whenever you reduce a creature to 0 HP with an attack, you can make another attack with the same weapon against a target within 5’. You can only cleave an number of targets equal to your Level in a single round.
 

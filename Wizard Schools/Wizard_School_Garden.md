@@ -18,7 +18,7 @@ A "good pair of boots" takes up one inventory slot, but provides bonuses to clim
 3. You can sleep anywhere, in any position, with a few moments notice. You can set environmental conditions that will wake you, such as “sunrise” or “rain.” 
    The garden wizard cantrips aren't very impressive, but changing the form of plants is more useful than you might think. Hand someone a rose, then change it to a brilliant blue (to match their eyes.) How many people could resist that? Also, the radius of growth is based on your actual level, not the number of wizard templates, so if you reach level 6 you'll cover over 100 square miles. Garden wizards this potent are very, very rare.
 
-### Garden Wizard Spell List
+## Garden Wizard Spell List
 
 **1. Clarity**
 
