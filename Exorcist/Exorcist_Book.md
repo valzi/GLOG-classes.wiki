@@ -39,7 +39,7 @@ The minimum requirements to begin an exorcism are a holy book and a holy symbol.
 
 **Literacy**
 
-You can read and write. [A surprising number of people](https://coinsandscrolls.blogspot.ca/2017/07/osr-medieval-correspondence-part-1-now.html?showComment=1500755925988#c3132873264689852595) could do both in the middle ages, but you can *really *write. Your letters can allow for Charisma tests at a distance. You can roll to see the intentions of an author, the delicate themes of a poem, and the inconsistencies in a complex text. To most people this is a kind of sorcery.
+You can read and write. [A surprising number of people](https://coinsandscrolls.blogspot.ca/2017/07/osr-medieval-correspondence-part-1-now.html?showComment=1500755925988#c3132873264689852595) could do both in the middle ages, but you can *really* write. Your letters can allow for Charisma tests at a distance. You can roll to see the intentions of an author, the delicate themes of a poem, and the inconsistencies in a complex text. To most people this is a kind of sorcery.
 
 **Keen Eye**
 

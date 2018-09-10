@@ -1,14 +1,14 @@
 Basic Changes: More advancement, parry works a little differently, less “disassociated.” Basically, your fighter can become even more of a murder machine.  
-  
-A: Parry, +1 attack per round  
+
+**A: Parry, +1 attack per round  
 B: Notches  
 C: Tricky, +2 Attack stat  
 D: Impress, Cleave  
 E: +2 crit range  
-F: Riposte  
+F: Riposte**  
 
 You gain +1 HP for each Fighter template you possess   
- 
+
 **Parry:** You can block with melee weapons. The enemy’s attack automatically hits and you subtract damage rolled by your parrying weapon. Dual wielding lets you roll both dice and take the highest. If the damage is 6 or more, you test breakage for your weapon. This makes you immune to critical hits. Once per day, you can block maximum damage. 
 
 **Notches:** Each time you attain a total of 10, 20, 30, and 50 kills with a weapon type, you can unlock a special ability for that weapon, increase your critical range by one step, or +1 damage.  

@@ -5,13 +5,13 @@ Starting Equipment: robes, holy book
 
 Starting Skill: see below
 
-A: Unarmed Strike, Literacy, Restrictions of Your Order
+**A: Unarmed Strike, Literacy, Restrictions of Your Order**
 
-B: Stunning Fist
+**B: Stunning Fist**
 
-C: Evasion, Obscure Knowledge
+**C: Evasion, Obscure Knowledge**
 
-D: Pronouncement, Improved Dodge
+**D: Pronouncement, Improved Dodge**
 
 **Unarmed Strike**
 You are not trained in the use of weapons. Even a cudgel is foreign to you. On a successful Attack roll you deal a maximum of 1 damage. 
