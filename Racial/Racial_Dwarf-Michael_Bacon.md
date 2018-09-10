@@ -17,47 +17,39 @@ Starting Skill: Craftsmanship. See *Professions* for a second skill.
 
 ## Templates
 
-A: Innate sense, Stony recovery, Obsession
+**A: Innate sense, Stony recovery, Obsession**
 
-B: Greed
+**B: Greed**
 
-C: Heart of the Mountain
+**C: Heart of the Mountain**
 
-D: Liver of the Delver
+**D: Liver of the Delver**
 
 You gain +1 HP for each Dwarf template you possess. 
 
 **An adventurer's first template must be a Dwarf template or none will ever be a dwarf template.**
 
-**A:**
-
-**Innate sense**
+## **Innate sense**
 
 Can smell/taste craftsmanship within 10'. This may be hampered by other overwhelming odors.
 
-**Stony recovery**
+## **Stony recovery**
 
 When a dwarf dies from poison or disease, it turns into stone for 1d6+7 days, then returns to life at 1 HP, purified of the malady.
 
-**Obsession**
+## **Obsession**
 
 Every time you rest in a civilized location, roll 1d20. On a 1, spend 1d20 days obsessed with making an object of power. Then roll 1d4 to see how great it is. A 1 means it is wonderful and 4 means its utility is questionable. Describe what you'd like it to be and the referee will describe what it actually is.
 
-**B:**
+## **Greed**
 
-**Greed**
+Gain a bonus to attribute checks for each slot of *treasure* carried beyond 5 slots.
 
-Gain a bonus to saves for each slot of *treasure* carried beyond 5 slots.
-
-**C:**
-
-**Heart of the Mountain**
+## **Heart of the Mountain**
 
 Always knows when all the secret doors and passages on a floor have been discovered.
 
-**D:**
-
-**Liver of the Delver**
+## **Liver of the Delver**
 
 Can sense the general direction of exits and stairs to other levels.
 
