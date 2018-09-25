@@ -119,8 +119,8 @@ You can trade either the three torches or the three rations for a roll on the **
 1. Bottle of mutagen (5 doses).
 1. Bible, full of twisting notes in the margins. They shift, speak to you.
 1. Adamantine nail, from Zulin’s throne?
-1. Five rocks carved with glowing runes (INT check to use, save or take 1 Trauma / 1d4*1d4 damage).
-1. An occultum coin. Holy balls.
+1. Three rocks carved with glowing runes (Magic Words, INT check to use, Save or take 1 Trauma / 1d4x1d4 damage).
+1. Pink Bead, six. When smashed on the ground, immediately turns into a huge mountain of fluffy bubbles
 1. Four random potions in a case
 1. Powdered mix of shattered wands and ground unicorn horn.
 1. Hawk, can communicate telepathically with you. Has an attitude.
@@ -215,4 +215,30 @@ You can trade either the three torches or the three rations for a roll on the **
 1. Mindblade. Weapon of your choice, here and gone again at a thought. Deals Wisdom damage if you choose, but the strain deals 1d6 actual physical harm to yourself if you do.
 1. Petrified lightning. Break towards target. Wear a blindfold and earmuffs.
 1. Towel. Innumerable uses. You hoopy frood.
+1. Tightly packed chunk of green slime. Why do you have this?! Completely illegal, having it in your possession and entering a city basically guarantees a conviction of civilicide.
+1. A gentleman's agreement with death. When you die, you can always come back as a ghost.
+1. Feather of Bravado.  When placed in a hat, it points in the direction of the nearest deadly foe capable of killing the PCs.  When placed in the bottom of one's shoe, allows them to run slightly faster.
+1. Grass Whistle.  When blown, roll for a random encounter. 
+1. Silk handkerchief/thread/rope, turns as solid as steel and back again on a command word.
+1. Ring of Organic Invisibility. Does not apply to equipment or clothing.
+1. Favor from a prescient mage. Once you decide what you want for the favor, turn over a rock (or equivalent). Has to be something someone could have placed there many years ago.
+1. Silver-sapphire flower. Plant it in a new type of corpse and it will grow a little more. 
+1. Idol of some forgotten demon or godling. Pray. Sacrifice. Build it a shrine.
+1. Ability to snap your fingers for a spark, both hands to deal 1d6 damage to you and 1d10 to a nearby target
+1. Ring of Swimming.  Wearer treats air as if it had the consistency of water.  You can "fly" by swimming through the air, but the air is too thick to breath.  Other water penalties also apply.
+1. Cruel Trap. Set this beartrap at any location. Leave it. Whenever you wish, it will reappear silently nearby within 1d6-INT ft of your target location.
+1. Vial of lich-wasp venom. A brutal, flesh-dissolving poison, deals +1d8 damage. Can be reused. Hold the jar against the wound, and the toxin will seep back in. The wasp was merely a host. The venom was the driving intelligence. Now it is your turn.
+1. Slime living symbiotically in your digestive tract
+1. Satan’s Little Finger. Actually just the last digit, it's half the size of your forearm. Unknown powers, but you'll instinctively know if there are other body parts nearby 
+1. Two drops of diamond honey. Cures all wounds, elevates to pseudo-godhood for 1d6 rounds
+1. Cracked chunk of stone, infomorphic. Will fix basically any ancient eldritch altars. If there's a missing piece, it will take its place. Removeable
+1. Classic sentient 1d4, 1- rope, 2- box, 3- helmet, 4- book. Roll a personality, defaults to snarky
+1. Ioun stone
+1. WEAPONISED ioun stone
+1. Saint's Bones. About the size of a cigar box.  Contains mandible + some carpals.  Will rattle ominously when a lie is uttered nearby.
+1. Amber Comb.  Any lightning attack within 10' is diverted to the comb instead.  If the comb takes 6 or more damage (it is not immune to lightning), it shatters.
+1. Omnidress. Can turn into any type of dress (can even imitate leather armor, but not metal).
+1. Small broom. When activated, will attempt to clean the dirtiest thing nearby.
+1. Giant's Ochre. Anything painted with this pigment will double in size.  Washes off easily with water or sweat.  (If you paint yourself, it'll wash off after 1d6 rounds of sweaty combat).
+1. Boots of Devouring. Cursed.  As soon as you put one on your foot it starts fucking eating you like a garbage disposal.  Feeding it lots of booze causes it to vomit out everything in its stomach (which may include some treasure).
 
