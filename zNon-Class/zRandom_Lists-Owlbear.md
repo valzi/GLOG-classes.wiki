@@ -34,7 +34,6 @@
 1. 9 rations
 1. Bear trap
 1. Bottle of poison
-1. A peasant, utterly devoted to you
 1. Magical healing herbs, three doses
 1. Lockpicks
 1. Vial of acid
@@ -58,11 +57,10 @@
 1. Holy symbol
 1. Shiny locket
 1. Jar of grease
-1. Spell "safely contained" in old journal
 1. Flute
 1. Towel
 1. Three iron ingots
-1. Strange fungus in a jar
+1. Strange fungus 
 1. Whip
 1. Spear
 1. Staff
@@ -78,7 +76,7 @@
 1. Alchemists tape, grey
 1. Paper, quill and ink in a writing case
 1. Ugly gauntlets
-1. Ironbound holy time
+1. Ironbound holy tome
 1. Satchel of charcoal
 1. Warm cloak
 1. Pickaxe
@@ -94,12 +92,26 @@
 1. Fancy clothes
 1. Bearskin
 1. Drinking horn
-1. Bag of questionable mushrooms
+1. Questionable mushrooms
 1. Whittling knife
 1. White powdered wig
 1. Mortar and pestle
 1. Tobacco and pipe, 5 uses
 1. Knucklebones of a saint… probably
+1. Spell in old journal
+1. Antique wand
+
+Likely spells:
+1. Sleep
+1. Acid Arrow
+1. Escape
+1. Magic Missile
+1. Burning Hands
+1. Feather Fall
+1. Grease
+1. Lock/Knock
+1. Illusion
+1. Transmute X to Y (Stone, Mud, Fire, Blood, Metal, Wood, Slime, Light, Water, Pain)
 
 You can trade either the three torches or the three rations for a roll on the **Character Interestifier**. You gain a:
 
