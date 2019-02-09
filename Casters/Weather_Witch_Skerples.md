@@ -53,7 +53,7 @@ Cost: lose 1d6 HP
 
 Effect: reroll the weather. You must accept the new result, even if it's identical to the old result. The weather changes in 1d6 hours. You can only attempt to change the weather once per day.
 
-\4. The Ague
+4. The Ague
 
 Chance to Work: 50% + 10% per Weather Witch template
 Time to Cast: 1 round
@@ -71,7 +71,7 @@ Cost: lose 1 HP
 
 Effect: you disappear. You can only do this if no one is paying attention to you and you have both feet on the ground. People can be looking near you, but they can't be watching you. You must reappear within 1 minute in any place you could have plausibly walked or run to. You can't fit through the bars of a jail cell, but you could walk through the open cell door, under the eyes of the guards, even if someone is blocking the way. You can use this ability any number of times per day.
 
-\6. Blight
+6. Blight
 
 Chance to Work: 60% + 10% per Weather Witch template
 
@@ -93,7 +93,7 @@ Effect: only works in a storm where lightning is visible. Target creature or obj
 
 
 
-\8. Kindle Flame
+8. Kindle Flame
 
 Chance to Work: 60% + 10% per Weather Witch template
 Time to Cast: 1 round
@@ -133,7 +133,7 @@ Cost: you are reduced to 0 HP. If you were at or below 0 HP,  you gain a Fatal W
 
 Effect: you work a miracle of fate. You can only do this once, *ever*. Example coincidences: stop someone from dying when there is no hope of their survival, dissipate a hurricane just before it strikes, have someone a thousand miles away experience a fatal accident, have an entire firing line of soldiers miss every shot. It must be *possible* for the event to occur purely by chance, even if the chance is a billion to one. Witnesses will usually find some way to explain it to fit their worldview.
 
-\11. Pariah
+11. Pariah
 
 Chance to Work: 100%
 
@@ -145,7 +145,7 @@ Effect: you have to dislike the target and you can only target a person without 
 
 
 
-\12. Fascinate
+12. Fascinate
 
 Chance to Work: 100%
 
@@ -157,7 +157,7 @@ Effect: you perform fascinating actions with your hands: card tricks, strange ge
 
 
 
-\13. Mancy
+13. Mancy
 
 Chance to Work: 100%, see below
 
@@ -169,17 +169,17 @@ Effect: Stolen from [here](http://hmmmarquis.blogspot.com/2018/07/mancy-or-why-d
 
 
 
-\1. Anthropomancy, or divination by entrails. Produces strange visions, encoded in shadowed symbols, that show a possible future or past for a question asked.
+1. Anthropomancy, or divination by entrails. Produces strange visions, encoded in shadowed symbols, that show a possible future or past for a question asked.
 
-\2. Asterimancy, or divination through stars. The sky, star maps, globes and pools that reflect the heavens. Reveals what sort of dire events - weather, war, murder, curses, and ghosts - are quickly approaching.
+2. Asterimancy, or divination through stars. The sky, star maps, globes and pools that reflect the heavens. Reveals what sort of dire events - weather, war, murder, curses, and ghosts - are quickly approaching.
 
-\3. Geomancy, or divination by earth. Break rocks, listen to how soil slides through the hand, hear the vibrations of trees, and then you will know what has happened recently in your area.
+3. Geomancy, or divination by earth. Break rocks, listen to how soil slides through the hand, hear the vibrations of trees, and then you will know what has happened recently in your area.
 
-\4. Necromancy, or divination through the dead. Take a skull, paint it, lavish it with oils, and then place it on a table in a dark room. Ask it three questions, and it will answer truthfully with the knowledge of the dead, though the answers will often bring you suffering.
+4. Necromancy, or divination through the dead. Take a skull, paint it, lavish it with oils, and then place it on a table in a dark room. Ask it three questions, and it will answer truthfully with the knowledge of the dead, though the answers will often bring you suffering.
 
-\5. Oionomancy, or divination by symbol. Watch the flights of birds, see what strange colors appear on someone's back, study how many crosses sit atop buildings around you. These will tell you when something dangerous, supernatural, or determined is nearby.
+5. Oionomancy, or divination by symbol. Watch the flights of birds, see what strange colors appear on someone's back, study how many crosses sit atop buildings around you. These will tell you when something dangerous, supernatural, or determined is nearby.
 
-\6. Pyromancy, or divination through flame. Light a flame, stare in it, use bones or aromatic wood instead of coal. In the fires you will see a series of images that tell you of dangers to come before the next sunrise.
+6. Pyromancy, or divination through flame. Light a flame, stare in it, use bones or aromatic wood instead of coal. In the fires you will see a series of images that tell you of dangers to come before the next sunrise.
 
 
 
@@ -245,7 +245,7 @@ If you want more root doctoring, [Lawful Neutral](http://unlawfulgames.blogspot.
 
 
 
-\17. Eyemark Charm
+17. Eyemark Charm
 
 Base Chance to Work: 100%
 
@@ -257,7 +257,7 @@ Effect: you can meditate for 10 minutes to see from an Eyemark Charm, no matter 
 
 
 
-\18. Wax Charm
+18. Wax Charm
 
 Base Chance to Work: 100%
 
@@ -285,7 +285,7 @@ Possible effects:
 
 
 
-\19. Deflection Charm
+19. Deflection Charm
 
 Base Chance to Work: 20% + 10% per Weather Witch template 
 
